@@ -1,0 +1,2 @@
+{"level":"info","message":" Server running in development mode on port 5000","service":"real-estate-backend","timestamp":"2025-11-13 23:59:58"}
+{"database":"MOHAMMAD","host":"localhost","level":"info","message":"✅ MongoDB connected successfully","service":"real-estate-backend","timestamp":"2025-11-13 23:59:58"}

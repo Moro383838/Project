@@ -1,5 +1,15 @@
+<<<<<<< HEAD
 node_modules/
 .env
 .DS_Store
 dist/
 build/
+=======
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Node Modules
+node_modules/
+>>>>>>> 7547c81eb32a5223ea0c7f9bb54c31b1aad5f853
